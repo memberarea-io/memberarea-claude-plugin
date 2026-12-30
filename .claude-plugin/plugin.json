@@ -20,5 +20,6 @@
   ],
   "documentationUrl": "https://help.memberarea.io/articles/connect-claude-to-your-memberarea",
   "supportUrl": "https://help.memberarea.io",
-  "privacyPolicyUrl": "https://memberarea.io/legal/privacy-policy"
+  "privacyPolicyUrl": "https://memberarea.io/legal/privacy-policy",
+  "termsOfServiceUrl": "https://memberarea.io/legal/terms-of-service"
 }
