@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memberarea": {
+      "type": "http",
+      "url": "https://app.memberarea.io/mcp"
+    }
+  }
+}

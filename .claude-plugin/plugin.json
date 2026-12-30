@@ -1,0 +1,17 @@
+{
+  "name": "memberarea",
+  "displayName": "MemberArea",
+  "version": "1.0.0",
+  "description": "Run your MemberArea workspace from a conversation: weekly report, inactive members, member support and community posts.",
+  "author": {
+    "name": "MemberArea",
+    "url": "https://memberarea.io"
+  },
+  "homepage": "https://memberarea.io",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "keywords": ["memberarea", "membership", "courses", "community", "members"],
+  "documentationUrl": "https://help.memberarea.io/articles/connect-claude-to-your-memberarea",
+  "supportUrl": "https://help.memberarea.io",
+  "privacyPolicyUrl": "https://memberarea.io/legal/privacy-policy"
+}
