@@ -10,7 +10,7 @@
   "homepage": "https://memberarea.io",
   "repository": "https://github.com/memberarea-io/memberarea-claude-plugin",
   "license": "MIT",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "memberarea",
     "membership",
