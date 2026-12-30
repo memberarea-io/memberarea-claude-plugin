@@ -8,9 +8,16 @@
     "url": "https://memberarea.io"
   },
   "homepage": "https://memberarea.io",
+  "repository": "https://github.com/memberarea-io/memberarea-claude-plugin",
   "license": "MIT",
   "icon": "./logo.png",
-  "keywords": ["memberarea", "membership", "courses", "community", "members"],
+  "keywords": [
+    "memberarea",
+    "membership",
+    "courses",
+    "community",
+    "members"
+  ],
   "documentationUrl": "https://help.memberarea.io/articles/connect-claude-to-your-memberarea",
   "supportUrl": "https://help.memberarea.io",
   "privacyPolicyUrl": "https://memberarea.io/legal/privacy-policy"
